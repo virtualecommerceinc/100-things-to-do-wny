@@ -1,0 +1,276 @@
+/* ============= Reset & Base ============= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* ============= Accessibility ============= */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ============= Typography ============= */
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+  color: #1a1a1a;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 0.3em;
+}
+
+h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  margin-top: 1.2em;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+/* ============= Layout ============= */
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #1a365d 0%, #2d5a8c 100%);
+  color: #fff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header-inner h1 {
+  color: #fff;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  opacity: 0.95;
+  margin-top: 0.5rem;
+}
+
+.site-main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.site-footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.footer-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-inner p {
+  margin-bottom: 0.5rem;
+}
+
+/* ============= Sections ============= */
+.intro-section,
+.coming-soon-section,
+.categories-nav {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.intro-section h2,
+.coming-soon-section h2,
+.categories-nav h2 {
+  margin-top: 0;
+}
+
+.intro-section p,
+.coming-soon-section p {
+  margin-bottom: 1rem;
+}
+
+/* ============= Categories Navigation ============= */
+.category-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.category-links a {
+  display: inline-block;
+  padding: 0.75rem 1rem;
+  background-color: #f0f0f0;
+  border: 2px solid #0066cc;
+  border-radius: 4px;
+  color: #0066cc;
+  text-align: center;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.category-links a:hover,
+.category-links a:focus {
+  background-color: #0066cc;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* ============= Category Sections ============= */
+.category-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.category-section h2 {
+  margin-top: 0;
+  color: #1a365d;
+  border-bottom: 3px solid #0066cc;
+  padding-bottom: 0.5rem;
+}
+
+.category-section p {
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* ============= Lists ============= */
+.category-list {
+  list-style: none;
+  padding: 0;
+}
+
+.category-list li {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  background-color: #f5f5f5;
+  border-left: 4px solid #0066cc;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.category-list li:hover {
+  background-color: #e8f0ff;
+  border-left-color: #0048a3;
+}
+
+.placeholder {
+  color: #999;
+  font-style: italic;
+}
+
+.coming-soon-section ul {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.coming-soon-section li {
+  margin-bottom: 0.5rem;
+}
+
+/* ============= Responsive Design ============= */
+@media (max-width: 768px) {
+  .site-main {
+    padding: 1rem 0.75rem;
+  }
+
+  .intro-section,
+  .coming-soon-section,
+  .category-section,
+  .categories-nav {
+    padding: 1.5rem 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .category-links {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .category-links a {
+    padding: 0.6rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    padding: 2rem 1rem;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+
+  .category-links {
+    grid-template-columns: 1fr;
+  }
+
+  .category-list li {
+    padding: 0.75rem;
+  }
+}

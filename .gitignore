@@ -1,0 +1,21 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node (if using npm/yarn in future)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts (if using a build tool in future)
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
