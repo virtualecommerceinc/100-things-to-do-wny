@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>100 Things to Do in Western New York Before You Die</title>
-  <meta name="description" content="Discover 100 amazing things to do in Western New York, from nature and food to history, family activities, day trips, seasonal experiences, and hidden gems." />
+  <title>Eden Restaurant Picker – Find Your Perfect Meal</title>
+  <meta name="description" content="Discover the best restaurants in and around Eden, NY. Quiz-powered recommendations, local favorites, and hidden gems from Western New York." />
   <link rel="canonical" href="https://virtualecommerceinc.github.io/100-things-to-do-wny/" />
   <meta name="robots" content="index,follow" />
   
   <!-- Open Graph Tags -->
-  <meta property="og:title" content="100 Things to Do in Western New York Before You Die" />
-  <meta property="og:description" content="Discover 100 amazing things to do in Western New York, from nature and food to history, family activities, day trips, seasonal experiences, and hidden gems." />
+  <meta property="og:title" content="Eden Restaurant Picker – Find Your Perfect Meal" />
+  <meta property="og:description" content="Discover the best restaurants in and around Eden, NY. Quiz-powered recommendations, local favorites, and hidden gems." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://virtualecommerceinc.github.io/100-things-to-do-wny/" />
   
@@ -18,126 +18,202 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  
-  <header class="site-header">
-    <div class="header-inner">
-      <h1>100 Things to Do in Western New York Before You Die</h1>
-      <p class="subtitle">Your guide to the best of Buffalo and the Western New York region</p>
+
+  <!-- Animated Background Layers -->
+  <div class="bg-layers" aria-hidden="true">
+    <div class="bg-layer sky"></div>
+    <div class="bg-layer clouds"></div>
+    <div class="bg-layer trees"></div>
+    <div class="bg-layer grass"></div>
+  </div>
+
+  <!-- Hero Header -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>🍽️ Eden Restaurant Picker</h1>
+      <p class="tagline">Find your perfect meal in Eden &amp; nearby WNY</p>
+      <div class="hero-actions">
+        <button type="button" class="btn btn-primary btn-lg" id="start-quiz-btn">
+          🎯 Take the Quiz
+        </button>
+        <button type="button" class="btn btn-secondary btn-lg" id="browse-list-btn">
+          📋 Browse All
+        </button>
+      </div>
     </div>
   </header>
 
+  <!-- Sticky Mini Navigation -->
+  <nav class="mini-nav" id="mini-nav" aria-label="Section navigation">
+    <div class="mini-nav-inner">
+      <a href="#quiz-section" class="nav-pill" data-section="quiz">🎯 Quiz</a>
+      <a href="#filters-section" class="nav-pill" data-section="filters">🔍 Filters</a>
+      <a href="#restaurant-list" class="nav-pill" data-section="restaurants">🏆 Top 10</a>
+      <a href="#shortlist-section" class="nav-pill" data-section="shortlist">⭐ Shortlist <span class="shortlist-count" id="shortlist-count-nav">0</span></a>
+      <a href="#about-section" class="nav-pill" data-section="about">ℹ️ About</a>
+    </div>
+  </nav>
+
   <main id="main" class="site-main">
-    <!-- Intro Section -->
-    <section class="intro-section">
-      <h2>Welcome to Western New York</h2>
-      <p>Western New York, centered around Buffalo, is a vibrant region full of natural beauty, world-class food, rich history, and unforgettable experiences. Whether you're a local looking to explore your backyard or a visitor seeking adventure, this list celebrates the 100 best things to do before you leave.</p>
-      <p>From Niagara Falls to the Finger Lakes, from urban cultural hotspots to quiet natural retreats, Western New York has something for everyone.</p>
+    
+    <!-- Quiz Section -->
+    <section id="quiz-section" class="section quiz-section collapsed">
+      <div class="section-header" id="quiz-header">
+        <h2>🎯 Restaurant Quiz</h2>
+        <p class="section-subtitle">Answer 5 quick questions to get personalized recommendations</p>
+        <button type="button" class="btn btn-primary" id="open-quiz-btn">Start Quiz</button>
+      </div>
     </section>
 
-    <!-- Coming Soon Section -->
-    <section class="coming-soon-section">
-      <h2>Coming Soon</h2>
-      <p>We're currently compiling the ultimate list of 100 Things to Do in Western New York through deep research from:</p>
-      <ul>
-        <li>Local Reddit communities and forums</li>
-        <li>Travel guides and tourism boards</li>
-        <li>Insider tips from Western New York residents</li>
-        <li>Seasonal and hidden gem discoveries</li>
-      </ul>
-      <p>The list will be organized by category, making it easy to find exactly what you're looking for. Check back soon!</p>
+    <!-- Filters Section -->
+    <section id="filters-section" class="section filters-section">
+      <div class="section-header">
+        <h2>🔍 Filter Restaurants</h2>
+      </div>
+      <div class="filters-grid" id="filters-container">
+        <!-- Filters rendered by JS -->
+      </div>
+      <div class="filter-actions">
+        <button type="button" class="btn btn-secondary btn-sm" id="clear-filters-btn">Clear All</button>
+        <button type="button" class="btn btn-accent btn-sm" id="random-pick-btn">🎲 Random Pick</button>
+      </div>
+      <div class="active-filters" id="active-filters"></div>
     </section>
 
-    <!-- Categories Navigation -->
-    <section class="categories-nav">
-      <h2>Explore by Category</h2>
-      <nav class="category-links">
-        <a href="#nature">Nature & Outdoors</a>
-        <a href="#food">Food & Dining</a>
-        <a href="#history">History & Culture</a>
-        <a href="#family">Family Activities</a>
-        <a href="#daytrips">Day Trips</a>
-        <a href="#seasonal">Seasonal Experiences</a>
-        <a href="#hidden-gems">Hidden Gems</a>
-      </nav>
+    <!-- Shortlist Panel -->
+    <section id="shortlist-section" class="section shortlist-section">
+      <div class="section-header">
+        <h2>⭐ Your Shortlist <span class="shortlist-count" id="shortlist-count">0</span></h2>
+        <p class="section-subtitle">Save restaurants to compare later</p>
+      </div>
+      <div class="shortlist-container" id="shortlist-container">
+        <p class="shortlist-empty" id="shortlist-empty">Click the ⭐ on any restaurant to add it here!</p>
+        <div class="shortlist-grid" id="shortlist-grid"></div>
+      </div>
+      <div class="shortlist-actions" id="shortlist-actions" style="display:none;">
+        <button type="button" class="btn btn-secondary btn-sm" id="clear-shortlist-btn">Clear Shortlist</button>
+        <button type="button" class="btn btn-accent btn-sm" id="random-shortlist-btn">🎲 Pick From Shortlist</button>
+      </div>
     </section>
 
-    <!-- Category Sections with Placeholders -->
-    <section id="nature" class="category-section">
-      <h2>Nature & Outdoors</h2>
-      <p>Discover the natural beauty of Western New York, from Niagara Falls to scenic trails and parks.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
+    <!-- Featured Spotlight -->
+    <section id="spotlight-section" class="section spotlight-section">
+      <div class="spotlight-badge">⭐ Featured Spotlight</div>
+      <div class="spotlight-card glass-card" id="spotlight-card">
+        <!-- Rendered by JS: Rayzor's Dawg House -->
+      </div>
     </section>
 
-    <section id="food" class="category-section">
-      <h2>Food & Dining</h2>
-      <p>Experience the culinary scene of Western New York, from beloved local restaurants to unique food experiences.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
+    <!-- Restaurant List -->
+    <section id="restaurant-list" class="section restaurants-section">
+      <div class="section-header">
+        <h2>🏆 Top Restaurants</h2>
+        <div class="sort-controls">
+          <label for="sort-select">Sort by:</label>
+          <select id="sort-select" class="sort-select">
+            <option value="recommended">Recommended</option>
+            <option value="name">Name (A-Z)</option>
+            <option value="cuisine">Cuisine</option>
+            <option value="location">Location</option>
+          </select>
+        </div>
+      </div>
+      <p class="results-count" id="results-count"></p>
+      <div class="restaurant-grid" id="restaurant-grid">
+        <!-- Restaurants rendered by JS -->
+      </div>
     </section>
 
-    <section id="history" class="category-section">
-      <h2>History & Culture</h2>
-      <p>Explore the rich cultural heritage and historical landmarks of Buffalo and Western New York.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
-    </section>
-
-    <section id="family" class="category-section">
-      <h2>Family Activities</h2>
-      <p>Fun and engaging activities perfect for families visiting or living in Western New York.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
-    </section>
-
-    <section id="daytrips" class="category-section">
-      <h2>Day Trips</h2>
-      <p>Explore nearby destinations and memorable day trip ideas throughout the region.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
-    </section>
-
-    <section id="seasonal" class="category-section">
-      <h2>Seasonal Experiences</h2>
-      <p>Experience Western New York in every season, with activities tailored to winter, spring, summer, and fall.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
-    </section>
-
-    <section id="hidden-gems" class="category-section">
-      <h2>Hidden Gems</h2>
-      <p>Discover lesser-known treasures and off-the-beaten-path experiences that locals love.</p>
-      <ul class="category-list">
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-        <li><span class="placeholder">Placeholder — research in progress</span></li>
-      </ul>
+    <!-- About / Disclaimer -->
+    <section id="about-section" class="section about-section">
+      <div class="glass-card">
+        <h2>ℹ️ About This Picker</h2>
+        <p>The Eden Restaurant Picker is a community-driven guide to help you discover great places to eat in and around Eden, NY. Our recommendations are based on:</p>
+        <ul>
+          <li>🗣️ Local Reddit communities and Facebook groups</li>
+          <li>⭐ Google Reviews and Yelp ratings</li>
+          <li>🏠 Personal visits and local knowledge</li>
+          <li>📰 Local food blogs and publications</li>
+        </ul>
+        <div class="disclaimer">
+          <h3>⚠️ Disclaimer</h3>
+          <p><strong>Hours, prices, and availability may change.</strong> Always call ahead or check the restaurant's official website before visiting. This guide is for informational purposes only and we cannot guarantee accuracy of all details.</p>
+          <p>Some restaurants may have seasonal hours or be temporarily closed. Phone numbers and addresses were verified at time of publication but may have changed.</p>
+        </div>
+      </div>
     </section>
   </main>
 
+  <!-- Quiz Modal -->
+  <div class="modal-overlay" id="quiz-modal" aria-hidden="true">
+    <div class="modal glass-card" role="dialog" aria-labelledby="quiz-modal-title" aria-modal="true">
+      <button type="button" class="modal-close" id="quiz-modal-close" aria-label="Close quiz">&times;</button>
+      <div class="modal-header">
+        <h2 id="quiz-modal-title">🎯 Find Your Perfect Restaurant</h2>
+        <div class="quiz-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="quiz-progress-fill"></div>
+          </div>
+          <span class="progress-text" id="quiz-progress-text">Question 1 of 5</span>
+        </div>
+      </div>
+      <div class="modal-body" id="quiz-body">
+        <!-- Quiz questions rendered by JS -->
+      </div>
+      <div class="modal-footer" id="quiz-footer">
+        <button type="button" class="btn btn-secondary" id="quiz-back-btn" disabled>← Back</button>
+        <button type="button" class="btn btn-primary" id="quiz-next-btn">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz Results Modal -->
+  <div class="modal-overlay" id="results-modal" aria-hidden="true">
+    <div class="modal modal-lg glass-card" role="dialog" aria-labelledby="results-modal-title" aria-modal="true">
+      <button type="button" class="modal-close" id="results-modal-close" aria-label="Close results">&times;</button>
+      <div class="modal-header">
+        <h2 id="results-modal-title">🎉 Your Top 3 Picks!</h2>
+      </div>
+      <div class="modal-body" id="results-body">
+        <!-- Quiz results rendered by JS -->
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="retake-quiz-btn">🔄 Retake Quiz</button>
+        <button type="button" class="btn btn-primary" id="view-all-btn">📋 View All Restaurants</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Random Pick Modal -->
+  <div class="modal-overlay" id="random-modal" aria-hidden="true">
+    <div class="modal glass-card" role="dialog" aria-labelledby="random-modal-title" aria-modal="true">
+      <button type="button" class="modal-close" id="random-modal-close" aria-label="Close">&times;</button>
+      <div class="modal-header">
+        <h2 id="random-modal-title">🎲 Random Pick</h2>
+      </div>
+      <div class="modal-body" id="random-body">
+        <div class="random-spinner" id="random-spinner">
+          <div class="spinner-text">Spinning...</div>
+          <div class="spinner-names" id="spinner-names"></div>
+        </div>
+        <div class="random-result" id="random-result" style="display:none;">
+          <!-- Random result rendered by JS -->
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="spin-again-btn">🎲 Spin Again</button>
+        <button type="button" class="btn btn-primary" id="close-random-btn">Got It!</button>
+      </div>
+    </div>
+  </div>
+
   <footer class="site-footer">
     <div class="footer-inner">
-      <p>&copy; 2026 100 Things to Do in Western New York. All rights reserved.</p>
-      <p><small>This is a community-driven guide. Suggestions welcome!</small></p>
+      <p>🍽️ Eden Restaurant Picker &copy; 2025</p>
+      <p><small>A community-driven guide to Eden &amp; WNY dining. <a href="#about-section">Learn more</a></small></p>
     </div>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
