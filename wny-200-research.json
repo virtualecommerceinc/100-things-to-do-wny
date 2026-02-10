@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Niagara Falls State Park",
+    "category": "state parks",
+    "location": "Niagara Falls, Niagara County",
+    "short_description": "America's oldest state park featuring the iconic Niagara Falls with observation decks, Maid of the Mist boat tours, and Cave of the Winds experiences.",
+    "experience_type": "scenic views, waterfalls, hiking",
+    "audience_fit": "families, tourists, photographers, all ages",
+    "source_confidence": "high",
+    "notes": "Free park entry, paid parking $5-15. Three major falls: American Falls, Bridal Veil Falls, Horseshoe Falls. Year-round access with seasonal attractions."
+  },
+  {
+    "title": "Letchworth State Park",
+    "category": "state parks",
+    "location": "Castile, Wyoming/Livingston Counties",
+    "short_description": "Known as the 'Grand Canyon of the East,' features 17-mile gorge with three major waterfalls, 66 miles of hiking trails, and dramatic 600-foot cliffs.",
+    "experience_type": "hiking, scenic views, waterfalls, camping",
+    "audience_fit": "hikers, families, campers, photographers, outdoor enthusiasts",
+    "source_confidence": "high",
+    "notes": "14,340 acres. $10 vehicle fee. Upper, Middle, and Lower Falls. Camping, cabins, white-water rafting, hot air ballooning available. Peak fall foliage destination."
+  },
+  {
+    "title": "Allegany State Park",
+    "category": "state parks",
+    "location": "Salamanca, Cattaraugus County",
+    "short_description": "The 'Wilderness Playground of Western NY' - one of largest NY state parks with old-growth forest, 80 miles of hiking trails, two lakes, and extensive camping.",
+    "experience_type": "hiking, camping, outdoor recreation, nature immersion",
+    "audience_fit": "campers, hikers, families, nature lovers, cross-country skiers",
+    "source_confidence": "high",
+    "notes": "65,000+ acres. Red House and Quaker Run areas. 25 miles groomed XC ski trails. Thunder Rocks geological formation. Cabins and tent camping available."
+  },
+  {
+    "title": "Whirlpool State Park",
+    "category": "state parks",
+    "location": "Niagara Falls, Niagara County",
+    "short_description": "Two-level park offering upper rim views and challenging descent into Niagara Gorge to see powerful whirlpool rapids and swirling waters up close.",
+    "experience_type": "hiking, scenic views, gorge exploration",
+    "audience_fit": "hikers, photographers, adventure seekers, moderately fit visitors",
+    "source_confidence": "high",
+    "notes": "Free admission. Steep stairs to gorge level. Part of Niagara Gorge trail system. Accessible via free Discover Niagara shuttle."
+  },
+  {
+    "title": "Devil's Hole State Park",
+    "category": "state parks",
+    "location": "Niagara Falls, Niagara County",
+    "short_description": "Niagara Gorge park with steep trail descent to river level, featuring Devil's Hole cave formation and dramatic views of powerful Niagara River rapids.",
+    "experience_type": "hiking, gorge exploration, scenic views",
+    "audience_fit": "experienced hikers, photographers, adventure seekers",
+    "source_confidence": "high",
+    "notes": "Free admission. More challenging stairs than Whirlpool. DO NOT enter water - extremely dangerous currents. Popular day-trip destination."
+  },
+  {
+    "title": "Golden Hill State Park",
+    "category": "state parks",
+    "location": "Barker, Orleans County",
+    "short_description": "Lake Ontario shoreline park featuring historic Thirty Mile Point Lighthouse, camping, and panoramic views of the Great Lake.",
+    "experience_type": "camping, lighthouse, scenic views",
+    "audience_fit": "families, campers, lighthouse enthusiasts, photographers",
+    "source_confidence": "high",
+    "notes": "$8 vehicle fee. Lighthouse tours $1/person (seasonal hours). Camping $15-31/night. Yurts available $90/night. No swimming beach."
+  }
+]
